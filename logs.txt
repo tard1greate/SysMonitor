@@ -1,0 +1,2 @@
+Windows System Monitor started!
+System information write.
